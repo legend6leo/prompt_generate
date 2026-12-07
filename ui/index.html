@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="app-token" content="__TOKEN__"><title>Prompt Agent · 提示词助手</title><link rel="stylesheet" href="/styles.css"><script src="/ui.js" defer></script></head>
+<body><div class="app">
+<aside id="side" aria-label="对话导航">
+<div class="brand"><i class="book" aria-hidden="true"></i><span>Prompt Agent</span><button class="close-side" aria-label="关闭侧栏">×</button></div>
+<button class="new"><span aria-hidden="true">＋</span>新建对话</button>
+<h2 class="side-heading">历史对话</h2><nav id="history" aria-label="历史对话"></nav>
+<div class="mode"><i aria-hidden="true"></i><span id="mode">正在连接</span></div></aside>
+<button class="veil" aria-label="关闭侧栏"></button>
+<main><header><button class="menu" aria-label="打开侧栏" aria-expanded="false" aria-controls="side">☰</button><span id="title">新对话</span></header>
+<div id="workspace" class="workspace empty">
+<section id="intro" class="intro"><span class="opening" aria-hidden="true">“</span><h1>帮你优化提示词。</h1></section>
+<section class="transcript" aria-label="聊天记录" tabindex="0"><div id="turns" class="column"></div></section>
+<div class="composer-wrap column"><form id="composer"><textarea rows="1" id="input" aria-label="输入需求" placeholder="描述需求，或粘贴需要改写的提示词…" required></textarea><button class="send" type="submit" aria-label="发送" title="发送"><span aria-hidden="true">↑</span></button></form><div class="composer-meta"><span class="shortcut" id="shortcut">Ctrl + Enter 发送</span>
+<div id="notice" role="status" aria-live="polite"></div></div></div></div></main></div></body></html>
